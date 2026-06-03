@@ -716,6 +716,7 @@ ul.cat li a.active {
     transform: translateX(0%)  translateY(0%);
     opacity: 1;
 }
+#itemsWork .hover-text { display: none }
 .project-copy {
     min-height: 200px;
     padding: 22px 20px 26px;
